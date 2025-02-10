@@ -51,7 +51,7 @@ Past the 50th day of a campaign, caravans that spawn with the highest possible W
 |:--:| 
 | *Caravans like the one pictured are exceedingly rare.* |
 
-## Technical
+# Technical
 
 Raids intercepts caravan spawn orders, calculates and applies the Cargo and Wealth flags to the caravan, reinforces its troops as appropriate, and then ceases operation.
 
