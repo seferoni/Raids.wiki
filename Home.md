@@ -13,8 +13,6 @@ Raids is a thorough-going rework and expansion of enemy camps and trade caravans
 [MSU](https://www.nexusmods.com/battlebrothers/mods/479?tab=files) is not a dependency of Raids, but Raids will interface with it to provide additional functionality if it is present.
 Without MSU, Raids cannot be configured.
 
-Further guidance on configuration will eventually be provided in the Articles section (pending). 
-
 # Installation/Updates
 
 A new game is required. Raids will not work correctly with ongoing playthroughs.
@@ -29,13 +27,13 @@ Note that I will be loosely adhering to SemVer specifications to indicate which 
 
 Remove the zip file from Battle Brothers\data. 
 
-Please do not attempt to remove mods from ongoing playthroughs.
+Please do not attempt to remove Raids from ongoing playthroughs.
 
 # Dependencies
 
-This mod was tested on [modding script hooks](https://www.nexusmods.com/battlebrothers/mods/42?tab=description) v21.1. Older versions may work, but are unsupported.
-This mod is supported only on games that have all DLCs.
-[MSU](https://www.nexusmods.com/battlebrothers/mods/479?tab=files) v1.2.7 will allow for mod settings configuration, but is otherwise optional. Older versions may work, but are unsupported.
+* This mod was tested on [modding script hooks](https://www.nexusmods.com/battlebrothers/mods/42?tab=description) v21.1. Older versions may work, but are unsupported.
+* This mod is supported only on games that have all DLCs.
+* [MSU](https://www.nexusmods.com/battlebrothers/mods/479?tab=files) v1.2.7 will allow for mod settings configuration, but is otherwise optional. Older versions may work, but are unsupported.
 
 # Credits & Thanks
 
