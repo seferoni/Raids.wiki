@@ -8,7 +8,7 @@ Raids attempts to accomplish this by tracking caravan Cargo and Wealth, two new 
 |:--:| 
 | *The fourth entry from the top down displays a caravan's Cargo, and the succeeding entry its Wealth.* |
 
-## Wealth
+# Wealth
 
 Like the Agitation property of lairs, caravan Wealth can occupy four values, (1–4). Wealth primarily controls two things - the total number of items of a particular Cargo type in a caravan's inventory, and the total number of reinforced troops for a given caravan's troop composition.
 
@@ -18,7 +18,7 @@ As of v1.1.0, attacking caravans now incurs the "Ambushed Trade Routes" situatio
 
 Military settlements and southern city-states provide a flat +1 to the wealth of their own caravans. Settlements of the largest size provide an additional +1. Settlements with more positive situations than negative also provide an additional +1 (conversely, settlements with more negative situations incur -1 to Wealth). Finally, there is a base random offset that provides either +1 or +2 to the overall Wealth value of a caravan. This does effectively mean that smaller, non-military settlements can never produce a caravan of the highest Wealth value (4), whereas southern city-states can never produce caravans with a Wealth value below 3, making them the most consistently lucrative targets for caravan raiders.
 
-## Cargo
+# Cargo
 
 Caravan cargo can be either of the type Supplies or Trade. These categories mimic vanilla nomenclature and therefore mostly separates food produce (along with tools, meds, and ammo) from trade goods.
 
@@ -33,7 +33,7 @@ The final cargo type is Unassorted, which essentially follows base game goods di
 |:--:| 
 | *The Assorted and Unassorted cargo types are, by design, relatively uncommon.* |
 
-## Troop Composition
+# Troop Composition
 
 The nature of a caravan's Cargo and Wealth also now dictates its troop composition. While no changes have been directly made to the vanilla spawn list or spawning procedures, Raids dynamically reinforces caravan troop composition upon spawn in accordance with assigned parameters.
 
@@ -43,7 +43,7 @@ Southern caravans will also make use of their own faction-specific elite troop t
 
 The appearance of stronger troop types is tethered to the passage of time in the game world. Raids will not spawn caravans bearing named loot or powerful troops until a certain number of days have elapsed within the current playthrough.
 
-## Named Loot
+# Named Loot
 
 Past the 50th day of a campaign, caravans that spawn with the highest possible Wealth value (4) have a chance to carry named items (in addition to their ordinary Cargo). This chance is, by default, 5% (v4.0.0) per spawn, if conditions obtain. These restrictions ensure that such caravans are quite rare - and when they do occur, they will never carry more than one named item at a time, and will always be fiercely guarded by the strongest enemies in the game.
 
@@ -51,8 +51,7 @@ Past the 50th day of a campaign, caravans that spawn with the highest possible W
 |:--:| 
 | *Caravans like the one pictured are exceedingly rare.* |
 
-### Technical
-
+## Technical
 
 Raids intercepts caravan spawn orders, calculates and applies the Cargo and Wealth flags to the caravan, reinforces its troops as appropriate, and then ceases operation.
 
