@@ -39,7 +39,7 @@ This mod is supported only on games that have all DLCs.
 
 # Credits & Thanks
 
-[AdamMil01](https://www.nexusmods.com/battlebrothers/users/23481364) for [modding script hooks](https://www.nexusmods.com/battlebrothers/mods/42).
-[Paul Taaks](https://www.artstation.com/airnesto) for the incredible art of Battle Brothers, as used in the thumbnail.
-The MSU team for [MSU](https://www.nexusmods.com/battlebrothers/mods/479)﻿.
-Additional sound effects from [ZapSplat](https://www.zapsplat.com/)﻿.
+* [AdamMil01](https://www.nexusmods.com/battlebrothers/users/23481364) for [modding script hooks](https://www.nexusmods.com/battlebrothers/mods/42).
+* [Paul Taaks](https://www.artstation.com/airnesto) for the incredible art of Battle Brothers, as used in the thumbnail.
+* The MSU team for [MSU](https://www.nexusmods.com/battlebrothers/mods/479)﻿.
+* Additional sound effects from [ZapSplat](https://www.zapsplat.com/)﻿.
