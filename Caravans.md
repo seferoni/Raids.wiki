@@ -4,5 +4,5 @@ Neither trade nor supply caravans are especially attractive beyond the early-mid
 
 Raids attempts to accomplish this by tracking caravan Cargo and Wealth, two new properties derived directly from that of their origin settlement.
 
-![The fourth entry from the top down displays a caravan's Cargo, and the succeeding entry its Wealth.](https://staticdelivery.nexusmods.com/mods/1688/images/643/643-1700276534-514170197.png)
-
+![](https://staticdelivery.nexusmods.com/mods/1688/images/643/643-1700276534-514170197.png)
+*The fourth entry from the top down displays a caravan's Cargo, and the succeeding entry its Wealth.*
