@@ -43,7 +43,7 @@ Each caravan will also carry no more than two of these items at a time. The base
 
 # Types
 
-As of v4.0.0, there are 9 Edicts in Raids, each with varying effects and persistence conditions, all of them designed to be highly impactful. A full list has been provided in the Articles section.
+As of v4.0.0, there are 9 Edicts in Raids, each with varying effects and persistence conditions, all of them designed to be highly impactful.
 
 Each Edict, besides having either permanent or temporary effects, has its own Discovery period, which also behaves as an indirect constraint on the maximum number of concurrent edicts that can be activated within a particular Agitation decay interval. Temporary Edicts tend to have significantly shorter Discovery periods than permanent Edicts.
 
