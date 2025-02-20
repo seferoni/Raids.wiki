@@ -39,7 +39,9 @@ When used, all other things being equal, official documents produce a random Edi
 
 Lairs carry up to four official documents, scaling linearly with their current Agitation. At baseline Agitation (Relaxed), lairs still carry a minimum of one official document. Passives carry a random number of official documents, but never greater than two at any given time.
 
-Each caravan will also carry no more than two of these items at a time. The base chance for acquiring an official document from a caravan is user-configurable. Supply caravans have an added +35% (v4.0.0) chance to carry an official document within their inventories. The chance to carry official documents is influenced by a caravan's Wealth.When acquired and present in the player's inventory, right-clicking on the Official Document item icon will produce a random Edict.
+Each caravan will also carry no more than two of these items at a time. The base chance for acquiring an official document from a caravan is user-configurable. Supply caravans have an added +35% (v4.0.0) chance to carry an official document within their inventories. The chance to carry official documents is influenced by a caravan's Wealth. 
+
+When acquired and present in the player's inventory, right-clicking on the Official Document item icon will produce a random Edict.
 
 # Types
 
